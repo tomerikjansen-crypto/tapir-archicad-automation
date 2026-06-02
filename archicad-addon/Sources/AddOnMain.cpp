@@ -670,6 +670,10 @@ GSErrCode Initialize (void)
             navigatorCommands, "1.5.0",
             "Creates Section elements on the floor plan."
         );
+        err |= RegisterCommand<CreateElevationsCommand> (
+            navigatorCommands, "1.5.0",
+            "Creates Elevation elements on the floor plan."
+        );
         AddCommandGroup (navigatorCommands);
     }
 
